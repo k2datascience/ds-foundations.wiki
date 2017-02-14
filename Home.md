@@ -18,6 +18,7 @@ Once you have completed all the content in Step 1, you should understand how to 
 2. Complete assignments and projects
 3. Commit changes to the local repository and push them to a remote GitHub repository
 4. Feel free to check out the [recorded Office Hours and Solutions](/content/5-office-hours.md)
+5. TAs will check your work prior to the start of the program.
 
 ---
 
