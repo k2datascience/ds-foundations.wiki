@@ -8,20 +8,6 @@ The Foundations program is a curated list of books, tutorials and other resource
 
 **This repository is constantly a work in progress.**
 
-### Step 1 - Getting Started
-  - [Local Setup](content/0-local-setup.md)
-  - [Development Environment](content/0-environment.md)
-  - [General Tips](content/0-general-tips.md)
-  - Read [Doing Data Science](https://medium.com/@rchang/my-two-year-journey-as-a-data-scientist-at-twitter-f0c13298aee6#.qfovgm9ps)
-
-### Step 2 - Computer Science and Python Programming
-- **Introduction to Computer Science** - [Harvard CS50](https://cs50.harvard.edu/)
-- **Python Programming** - [Udacity's Introduction to Programming](https://www.udacity.com/course/intro-to-computer-science--cs101)
-- **Practice:**
-  - Procedural and OOP Version of the [Blackjack Game](https://en.wikipedia.org/wiki/Blackjack)
-  - Analysis of US Births - [Notebook](/code/births.ipynb) and [Data](/code/us_births.csv)
-  - Analysis of Gun Deaths - [Notebook](/code/deaths.ipynb) and [Data](/code/guns.csv)
-
 ### Step 3 - Storing and Analyzing Data
 - [SQL and Relational Databases](content/2-gathering-data.md)
 - [Python Data Analysis](content/3-data-analysis.md)
