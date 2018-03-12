@@ -1,4 +1,4 @@
-![K2 logo](https://github.com/k2datascience/ds-foundations/blob/master/images/k2_logo.png)
+![K2 logo](http://www.k2datascience.com/images/landing-elements/k2_blue_logo@3x.png)
 
 # [K2](http://www.k2datascience.com/) Foundations Program
 
