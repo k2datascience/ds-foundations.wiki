@@ -1,4 +1,4 @@
-![K2 logo](http://www.k2datascience.com/images/landing-elements/k2_blue_logo@2x.png)
+![K2 logo](http://www.k2datascience.com/images/landing-elements/k2_blue_logo.png)
 
 # [K2](http://www.k2datascience.com/) Foundations Program
 
