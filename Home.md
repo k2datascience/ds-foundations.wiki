@@ -1,6 +1,6 @@
 ![K2 logo](http://www.k2datascience.com/images/layout-elements/k2_blue_logo@3x.png)
 
-# [K2](http://www.k2datascience.com/) Foundations Program
+# Foundations Program
 
 ## <a name="section-a"></a>Overview
 
