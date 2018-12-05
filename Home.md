@@ -1,6 +1,4 @@
-![K2 logo](http://www.k2datascience.com/images/layout-elements/k2_blue_logo@3x.png)
-
-# Foundations Program
+# K2 Data Science - Foundations Program
 
 ## <a name="section-a"></a>Overview
 
